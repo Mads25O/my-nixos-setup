@@ -10,6 +10,8 @@
         self.nixosModules.desktopApps
         self.nixosModules.mullvad
         self.nixosModules.sddm
+        self.nixosModules.gaming
+        self.nixosModules.gamedev
       ];
 
       home-manager.users.mads = import ./_home.nix;
