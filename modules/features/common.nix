@@ -15,6 +15,10 @@
           "$HOME/.local/share/flatpak/exports/share"
         ];
       };
+  
+      # Batteri procent
+      services.upower.enable = true;
+      services.power-profiles-daemon.enable = true;
 
       boot.loader.systemd-boot.enable = true;
       boot.loader.efi.canTouchEfiVariables = true;
@@ -91,6 +95,7 @@
       };
 
       programs.firefox.enable = true;
+      documentation.doc.enable = false;
       nixpkgs.config.allowUnfree = true;
 
       environment.systemPackages = with pkgs; [
@@ -116,6 +121,9 @@
         pulseaudio 
         appimage-run
         nautilus
+
+        # QBittorrent
+        qbittorrent
         
         # Fonts
         nerd-fonts.jetbrains-mono

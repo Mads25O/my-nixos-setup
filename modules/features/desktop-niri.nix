@@ -21,7 +21,6 @@
 
       packages.desktopNiri = inputs.wrapper-modules.wrappers.niri.wrap {
         inherit pkgs;
-        v2-settings = true;
         settings = {
           spawn-at-startup = [
             (lib.getExe self'.packages.myNoctalia)
